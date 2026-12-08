@@ -50,3 +50,21 @@ The project uses synthetic GPS data and simulated store locations. Results repre
 
 
 
+
+## Complete KPI Measures
+
+- Total Stores: 15 stores.
+- Total GPS Pings: 14,885 pings across store catchments.
+- Average Hourly Pings: Average hourly footfall per store.
+- Peak Hourly Pings: Highest peak-hour footfall among stores.
+- Total Active Hours: Sum of active hours across all stores.
+- Average Store Footfall: 992.33 GPS pings per store.
+
+## Dashboard Interpretation
+
+The KPI measures help compare store activity and understand retail performance. Hourly footfall helps identify busy periods, while store performance helps compare locations.
+
+## Important Data Note
+
+GPS pings are simulated activity records, not actual customer visits or sales. Overlapping store catchments can count the same ping more than once.
+
